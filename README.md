@@ -1,4 +1,12 @@
-## Hi there 👋
+## Hello!
+
+### Cytometry in R - Starter Questions
+
+- Favorite Fluorophore: BV421
+
+- Previous Coding Experience: General plotting with ggplot in R, scRNA-seq analysis Seurat, I took a Python class once, miscellaneous dabbling.
+
+- What I hope to get from this course: I would love to learn how to analyse large spectral datasets flow datasets in R. Freedom from FlowJo!!
 
 <!--
 **jbianchi1942/jbianchi1942** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
